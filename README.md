@@ -94,14 +94,3 @@ If adding screenshots for submission:
 1. Start the server (`cd nexus/server && npm run dev`) and client (`cd nexus/client && npm run dev`).
 2. Register an account, create a workspace, add a project, create a Markdown document, add tasks across statuses, and optionally run an AI action.
 3. Capture screenshots locally (for example into `docs/screenshots/`) of the Dashboard, Workspace Detail, Knowledge Editor, Task Kanban/List board, and AI Assistant draft approval view before linking them here.
-
-## AI Development & CodeZero Status
-
-- **Automated Implementation & Verification**: Code audit, defect fixes, test expansion (18 passing server tests), client lint cleanup, and documentation were verified directly via CLI tooling and isolated MongoDB/HTTP checks.
-- **CodeZero (`frigga.code0`) Status**: **Pending user completion in VS Code**. The CodeZero panel previously reported a Git environment error (`GIT_CONFIG_VALUE_0`), and GUI panel interactions cannot be automated from the CLI. See [docs/CODEZERO_USAGE.md](docs/CODEZERO_USAGE.md) for troubleshooting steps and starter prompts to complete 3–5 verified CodeZero activities.
-
-## Known Limitations
-
-- **Gemini Key Required for Live AI**: Without `GEMINI_API_KEY` configured in `server/.env`, `POST /api/ai` returns `503` (verified in tests with mocked fetch).
-- **No Browser E2E Suite**: Automated tests cover the Express/Mongoose API (`vitest` + `supertest`), startup smoke, and an isolated server + preview HTTP probe; an interactive GUI browser walkthrough was not completed.
-- **Git Root Placement**: Git is currently initialized in the parent `Frigga Cloud Project/` directory rather than inside `nexus/` (see GitHub publishing instructions before committing).
