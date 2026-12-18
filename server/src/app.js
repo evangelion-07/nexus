@@ -17,7 +17,7 @@ const app = express();
 app.disable("x-powered-by");
 app.use(helmet());
 app.use(cors({
-  origin: (process.env.CLIENT_URL || "http://localhost:5173").split(",").map((value) => value.trim()),
+  origin: (process.env.CLIENT_URL || "http://localhost:5173,http://127.0.0.1:5173").split(",").map((value) => value.trim()),
   credentials: false,
 }));
 app.use(express.json({ limit: "1mb" }));
