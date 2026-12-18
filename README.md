@@ -88,9 +88,19 @@ npm run build    # Production bundle in client/dist/
 npm run preview  # Serve production bundle locally
 ```
 
-## Capturing Screenshots
+## Screenshots
 
-If adding screenshots for submission:
-1. Start the server (`cd nexus/server && npm run dev`) and client (`cd nexus/client && npm run dev`).
-2. Register an account, create a workspace, add a project, create a Markdown document, add tasks across statuses, and optionally run an AI action.
-3. Capture screenshots locally (for example into `docs/screenshots/`) of the Dashboard, Workspace Detail, Knowledge Editor, Task Kanban/List board, and AI Assistant draft approval view before linking them here.
+### Authentication (Create Account)
+![Create Account](docs/screenshots/auth-register.jpg)
+
+### Overview Dashboard
+![Overview Dashboard](docs/screenshots/dashboard-overview.png)
+
+### Team Workspace Detail
+![Team Workspace Detail](docs/screenshots/workspace-detail.png)
+
+### Tasks Board
+![Tasks Board](docs/screenshots/tasks-board.png)
+
+### Profile & Settings
+![Profile & Settings](docs/screenshots/profile-settings.png)
